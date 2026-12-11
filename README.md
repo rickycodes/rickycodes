@@ -7,9 +7,9 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>👀 Check out what I'm currently working on</summary><br />
 
-- [rickycodes/www](https://github.com/rickycodes/www) - my website built using Rust (wasm-bindgen) → .wasm (1 day ago)
-- [rickycodes/www-assets](https://github.com/rickycodes/www-assets) - static assets for www (2 days ago)
-- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (2 days ago)
+- [rickycodes/www](https://github.com/rickycodes/www) - my website built using Rust (wasm-bindgen) → .wasm (2 days ago)
+- [rickycodes/www-assets](https://github.com/rickycodes/www-assets) - static assets for www (3 days ago)
+- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (3 days ago)
 - [rickycodes/cv](https://github.com/rickycodes/cv) - curriculum vitae (2 weeks ago)
 - [rickycodes/weup](https://github.com/rickycodes/weup) - Checks website HTTPS and email MX records, with optional outage and recovery email alerts via GitHub Actions. (1 month ago)
 </details>
@@ -27,10 +27,10 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>🔭 Latest releases I've contributed to</summary><br />
 
-- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) ([v1.1.0](https://github.com/rickycodes/gpui-pass/releases/tag/v1.1.0), 1 day ago) - GPUI desktop client for `pass` password stores, with YubiKey support.
-- [rickycodes/emoji-picker](https://github.com/rickycodes/emoji-picker) ([v1.0.0](https://github.com/rickycodes/emoji-picker/releases/tag/v1.0.0), 1 month ago) - :poop: A lightweight, accessible emoji picker built with vanilla JavaScript.
+- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) ([v1.1.0](https://github.com/rickycodes/gpui-pass/releases/tag/v1.1.0), 2 days ago) - GPUI desktop client for `pass` password stores, with YubiKey support.
+- [rickycodes/emoji-picker](https://github.com/rickycodes/emoji-picker) ([v1.0.0](https://github.com/rickycodes/emoji-picker/releases/tag/v1.0.0), 2 months ago) - :poop: A lightweight, accessible emoji picker built with vanilla JavaScript.
 - [rickycodes/proxmox_znc](https://github.com/rickycodes/proxmox_znc) ([v0.1.0](https://github.com/rickycodes/proxmox_znc/releases/tag/v0.1.0), 5 months ago) - A small Proxmox host-side installer that creates an Alpine LXC and bootstraps a basic ZNC bounce.
-- [rickycodes/oysterclip](https://github.com/rickycodes/oysterclip) ([v0.1.1](https://github.com/rickycodes/oysterclip/releases/tag/v0.1.1), 7 months ago) - A lightweight clipboard manager that captures and stores your  clipboard history locally—text and images, encrypted and searchable.
+- [rickycodes/oysterclip](https://github.com/rickycodes/oysterclip) ([v0.1.1](https://github.com/rickycodes/oysterclip/releases/tag/v0.1.1), 8 months ago) - A lightweight clipboard manager that captures and stores your  clipboard history locally—text and images, encrypted and searchable.
 - [rickycodes/card](https://github.com/rickycodes/card) ([v1.6.17](https://github.com/rickycodes/card/releases/tag/v1.6.17), 4 years ago) - npx business card built with rust targeting wasm
 </details>
 
