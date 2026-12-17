@@ -7,7 +7,7 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>👀 Check out what I'm currently working on</summary><br />
 
-- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (4 days ago)
+- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (5 days ago)
 - [rickycodes/www](https://github.com/rickycodes/www) - my website built using Rust (wasm-bindgen) → .wasm (1 week ago)
 - [rickycodes/www-assets](https://github.com/rickycodes/www-assets) - static assets for www (1 week ago)
 - [rickycodes/cv](https://github.com/rickycodes/cv) - curriculum vitae (3 weeks ago)
@@ -38,8 +38,8 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 <details><summary>🔨 My recent Pull Requests</summary><br />
 
 - [refactor(wasm): migrate to wasm-bindgen](https://github.com/rickycodes/www/pull/14) on [rickycodes/www](https://github.com/rickycodes/www) (3 months ago)
-- [feat: add dark mode](https://github.com/rickycodes/www/pull/12) on [rickycodes/www](https://github.com/rickycodes/www) (3 months ago)
-- [feat: add dark mode](https://github.com/rickycodes/www/pull/11) on [rickycodes/www](https://github.com/rickycodes/www) (3 months ago)
+- [feat: add dark mode](https://github.com/rickycodes/www/pull/12) on [rickycodes/www](https://github.com/rickycodes/www) (4 months ago)
+- [feat: add dark mode](https://github.com/rickycodes/www/pull/11) on [rickycodes/www](https://github.com/rickycodes/www) (4 months ago)
 - [WebUI: paste torrent links anywhere to add them immediately](https://github.com/qbittorrent/qBittorrent/pull/24400) on [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) (6 months ago)
 - [milkdrop](https://github.com/rickycodes/mister_rastercast/pull/1) on [rickycodes/mister_rastercast](https://github.com/rickycodes/mister_rastercast) (7 months ago)
 </details>
