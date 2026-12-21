@@ -7,10 +7,10 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>👀 Check out what I'm currently working on</summary><br />
 
-- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (2 days ago)
+- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (3 days ago)
 - [rickycodes/www](https://github.com/rickycodes/www) - my website built using Rust (wasm-bindgen) → .wasm (1 week ago)
 - [rickycodes/www-assets](https://github.com/rickycodes/www-assets) - static assets for www (1 week ago)
-- [rickycodes/cv](https://github.com/rickycodes/cv) - curriculum vitae (3 weeks ago)
+- [rickycodes/cv](https://github.com/rickycodes/cv) - curriculum vitae (4 weeks ago)
 - [rickycodes/weup](https://github.com/rickycodes/weup) - Checks website HTTPS and email MX records, with optional outage and recovery email alerts via GitHub Actions. (1 month ago)
 </details>
 
