@@ -7,10 +7,10 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>👀 Check out what I'm currently working on</summary><br />
 
-- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (today)
-- [rickycodes/www](https://github.com/rickycodes/www) - my website built using Rust (wasm-bindgen) → .wasm (1 week ago)
+- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) - GPUI desktop client for `pass` password stores, with YubiKey support. (1 day ago)
+- [rickycodes/www](https://github.com/rickycodes/www) - my website built using Rust (wasm-bindgen) → .wasm (2 weeks ago)
 - [rickycodes/www-assets](https://github.com/rickycodes/www-assets) - static assets for www (2 weeks ago)
-- [rickycodes/cv](https://github.com/rickycodes/cv) - curriculum vitae (4 weeks ago)
+- [rickycodes/cv](https://github.com/rickycodes/cv) - curriculum vitae (1 month ago)
 - [rickycodes/weup](https://github.com/rickycodes/weup) - Checks website HTTPS and email MX records, with optional outage and recovery email alerts via GitHub Actions. (1 month ago)
 </details>
 
@@ -27,7 +27,7 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>🔭 Latest releases I've contributed to</summary><br />
 
-- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) ([v1.2.0](https://github.com/rickycodes/gpui-pass/releases/tag/v1.2.0), today) - GPUI desktop client for `pass` password stores, with YubiKey support.
+- [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) ([v1.2.0](https://github.com/rickycodes/gpui-pass/releases/tag/v1.2.0), 1 day ago) - GPUI desktop client for `pass` password stores, with YubiKey support.
 - [rickycodes/emoji-picker](https://github.com/rickycodes/emoji-picker) ([v1.0.0](https://github.com/rickycodes/emoji-picker/releases/tag/v1.0.0), 2 months ago) - :poop: A lightweight, accessible emoji picker built with vanilla JavaScript.
 - [rickycodes/proxmox_znc](https://github.com/rickycodes/proxmox_znc) ([v0.1.0](https://github.com/rickycodes/proxmox_znc/releases/tag/v0.1.0), 6 months ago) - A small Proxmox host-side installer that creates an Alpine LXC and bootstraps a basic ZNC bounce.
 - [rickycodes/oysterclip](https://github.com/rickycodes/oysterclip) ([v0.1.1](https://github.com/rickycodes/oysterclip/releases/tag/v0.1.1), 8 months ago) - A lightweight clipboard manager that captures and stores your  clipboard history locally—text and images, encrypted and searchable.
@@ -37,7 +37,7 @@ linux, cyling, type systems, camping, rustlang, webassembly, command line interf
 
 <details><summary>🔨 My recent Pull Requests</summary><br />
 
-- [upgrade GPUI and remove vendored patches](https://github.com/rickycodes/gpui-pass/pull/13) on [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) (today)
+- [upgrade GPUI and remove vendored patches](https://github.com/rickycodes/gpui-pass/pull/13) on [rickycodes/gpui-pass](https://github.com/rickycodes/gpui-pass) (1 day ago)
 - [refactor(wasm): migrate to wasm-bindgen](https://github.com/rickycodes/www/pull/14) on [rickycodes/www](https://github.com/rickycodes/www) (3 months ago)
 - [feat: add dark mode](https://github.com/rickycodes/www/pull/12) on [rickycodes/www](https://github.com/rickycodes/www) (4 months ago)
 - [feat: add dark mode](https://github.com/rickycodes/www/pull/11) on [rickycodes/www](https://github.com/rickycodes/www) (4 months ago)
